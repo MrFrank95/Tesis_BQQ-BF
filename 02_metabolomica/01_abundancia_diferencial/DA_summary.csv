@@ -1,0 +1,4 @@
+"contrast","type","sig.PVal","sig.FDR","pval_thresh","lfc_thresh","p_adj_method"
+"SKOV_3vsOVCAR_3","down","11","11",0.05,1,"BH"
+"SKOV_3vsOVCAR_3","nonsig","9","14",0.05,1,"BH"
+"SKOV_3vsOVCAR_3","up","12","7",0.05,1,"BH"
